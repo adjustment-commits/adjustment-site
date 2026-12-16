@@ -614,6 +614,29 @@ img {
   font-weight: 600;
 }
 
+.more-field {
+  margin: 0 0 20px;
+  padding: 0 0 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.more-field a {
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.more-field a:hover {
+  color: var(--accent);
+}
+
+.more-field p {
+  margin: 5px 0 0;
+  color: var(--sub);
+  font-size: 0.78rem;
+}
+
 .more-links {
   display: flex;
   gap: 10px 24px;
@@ -1217,13 +1240,17 @@ footer a {
 
 <section class="more">
   <div class="more-inner">
-    <p class="more-title">adjustmentをさらに見る</p>
-
+    <h2 class="more-title">adjustmentの活動</h2>
+    <div class="more-field">
+      <a href="./field/index.html">field　現場活動</a>
+      <p>チームサポート・講習・セッション</p>
+    </div>
+    <p class="more-title">考え方・研究・制作</p>
     <div class="more-links">
-      <a href="./principles/index.html">原理原則</a>
+      <a href="./principles/index.html">原理・原則</a>
+      <a href="./lab/index.html">lab　研究・考察</a>
       <a href="./campus/index.html">Digital Research Campus</a>
-      <a href="./lab/index.html">Lab</a>
-      <a href="./craft/index.html">Craft</a>
+      <a href="./craft/index.html">craft　制作記録</a>
     </div>
   </div>
 </section>
