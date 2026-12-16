@@ -7,7 +7,7 @@
 <meta name="description" content="整-adjustment- 西本裕の公式サイト。富山を拠点に野球選手を中心として、競技上の目的から原理・原則に基づく課題解決、身体評価、トレーニング、チームサポートを行います。">
 <link rel="manifest" href="./manifest.json">
 <meta name="theme-color" content="#ffffff">
-<link rel="apple-touch-icon" href="./assets/icon-192.png">
+<link rel="apple-touch-icon" href="./assets/icon-sei.jpg">
 
 <style>
 *,
@@ -1260,5 +1260,13 @@ footer a {
   <a href="./legal.html">販売・利用規約</a>
 </footer>
 
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js", { scope: "./" })
+      .catch(error => console.warn("Service Worker:", error));
+  });
+}
+</script>
 </body>
 </html>

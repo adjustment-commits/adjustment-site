@@ -1,45 +1,27 @@
 {
-  "name": "整 -adjustment-｜field・lab・craft",
-  "short_name": "adjustment-lab",
-  "start_url": "/adjustment-lab/index.html",
-  "scope": "/adjustment-lab/",
+  "name": "整-adjustment-",
+  "short_name": "adjustment",
+  "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f8faf9",
   "theme_color": "#00b386",
   "orientation": "portrait",
   "lang": "ja",
-  "description": "現場・研究・制作の3部門で構成された実践ブランド。adjustment-field・lab・craftが連携し、再現性を科学する。",
+  "description": "西本裕の公式サイト。現場活動、研究・考察、制作記録を掲載。",
   "icons": [
     {
-      "src": "/adjustment-lab/assets/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "/adjustment-lab/assets/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png"
-    },
-    {
-      "src": "/adjustment-lab/assets/icon-field.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/adjustment-lab/assets/icon-lab.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/adjustment-lab/assets/icon-craft.png",
-      "sizes": "192x192",
-      "type": "image/png",
+      "src": "./assets/icon-sei.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
       "purpose": "any"
     }
   ],
-  "categories": ["education", "fitness", "productivity"],
+  "categories": [
+    "education",
+    "fitness",
+    "productivity"
+  ],
   "related_applications": [],
   "prefer_related_applications": false
 }
