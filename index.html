@@ -891,47 +891,71 @@ footer a {
 }
 /* ENGINEER：考え方と役割 */
 .engineer-copy {
-  max-width: 760px;
+  max-width: 700px;
   font-size: 0.91rem;
 }
 .engineer-copy h3 {
-  margin: 28px 0 12px;
-  font-size: 1.03rem;
+  margin: 34px 0 12px;
+  font-size: 0.96rem;
   font-weight: 500;
 }
 .engineer-copy h3:first-child { margin-top: 0; }
-.engineer-copy p { margin: 0 0 16px; }
-.engineer-grid,
-.engineer-pillars {
-  display: grid;
-  gap: 0 20px;
-  margin: 20px 0;
+.engineer-copy p {
+  margin: 0 0 16px;
 }
-.engineer-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.engineer-pillars { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.engineer-grid > div,
-.engineer-pillars > div {
+.engineer-copy .engineer-lead {
+  font-size: 1.18rem;
+  line-height: 1.85;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  margin-bottom: 22px;
+}
+.engineer-process {
+  margin: 24px 0 30px;
   border-top: 1px solid var(--line);
-  padding: 12px 0;
 }
-.engineer-grid small,
-.engineer-pillars small {
+.engineer-process > div {
+  display: grid;
+  grid-template-columns: 144px minmax(0, 1fr);
+  gap: 18px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+}
+.engineer-process dt {
+  font-weight: 500;
+  font-size: 0.88rem;
+}
+.engineer-process dt small {
   display: block;
+  font-size: 0.66rem;
   color: var(--sub);
-  font-size: 0.68rem;
+  font-weight: 400;
   letter-spacing: 0.04em;
 }
-.engineer-grid strong,
-.engineer-pillars strong {
-  display: block;
-  margin: 4px 0;
+.engineer-process dd {
+  margin: 0;
+  align-self: center;
+  font-size: 0.85rem;
+}
+.engineer-pillars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  margin: 14px 0 10px;
+  font-size: 0.93rem;
   font-weight: 500;
 }
-.engineer-grid p { font-size: 0.8rem; margin: 0; }
-.engineer-copy .engineer-note { color: var(--sub); font-size: 0.75rem; }
+.engineer-copy .engineer-note {
+  margin-top: 24px;
+  color: var(--sub);
+  font-size: 0.75rem;
+}
 @media (max-width: 760px) {
-  .engineer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .engineer-pillars { grid-template-columns: 1fr; }
+  .engineer-process > div {
+    grid-template-columns: 100px minmax(0, 1fr);
+    gap: 12px;
+  }
+  .engineer-copy .engineer-lead { font-size: 1.08rem; }
 }
 </style>
 </head>
@@ -984,24 +1008,38 @@ footer a {
     <h2 class="section-title">私の考え方と役割</h2>
     <div class="engineer-copy">
       <h3>なぜ、ENGINEERなのか。</h3>
-      <p>身体をどう動かすか、何を鍛えるか。その前に、競技上の目的を達成するためには物理的に何が必要なのかを考えます。そこから身体の構造・機能、競技技術、トレーニングへと逆算します。</p>
-      <p>目的から逆算し、原理・原則に基づいて競技課題を解決する。この専門的な役割を、adjustmentではENGINEERと定義しています。</p>
-      <div class="engineer-grid">
-        <div><small>ANALYSIS</small><strong>分析</strong><p>観測された現象から課題と仮説を整理する。</p></div>
-        <div><small>EDUCATION</small><strong>教育</strong><p>必要な原理を理解し、体感できるようにする。</p></div>
-        <div><small>INTERVENTION</small><strong>介入</strong><p>目的に必要な条件を整えるために働きかける。</p></div>
-        <div><small>VERIFICATION</small><strong>検証</strong><p>選手の反応や競技データから仮説を確かめる。</p></div>
-      </div>
+      <p class="engineer-lead">身体をどう動かすか、何を鍛えるか。<br>
+        その前に、目的を達成するために何が必要なのかを考えます。</p>
+      <p>野球であれば、ホームに還ること、還らせないこと。そこから速度、方向、距離、時間、力といった物理的な成立条件を考え、身体の構造や機能、技術、トレーニングへとつなげていきます。</p>
+      <p>目的から逆算し、原理・原則に基づいて競技課題を解決する。その役割を、adjustmentではENGINEERと定義しています。</p>
+
+      <dl class="engineer-process">
+        <div>
+          <dt>分析<small>ANALYSIS</small></dt>
+          <dd>観測された現象から課題を整理し、仮説を立てる。</dd>
+        </div>
+        <div>
+          <dt>教育<small>EDUCATION</small></dt>
+          <dd>必要な原理を選手が理解し、体感できるようにする。</dd>
+        </div>
+        <div>
+          <dt>介入<small>INTERVENTION</small></dt>
+          <dd>目的とする現象が成立するための条件を整える。</dd>
+        </div>
+        <div>
+          <dt>検証<small>VERIFICATION</small></dt>
+          <dd>選手の反応や競技データから仮説を確かめる。</dd>
+        </div>
+      </dl>
+
       <h3>大切にしている3つの視点</h3>
-      <div class="engineer-pillars">
-        <div><small>LOAD</small><strong>荷重利用</strong></div>
-        <div><small>SEQUENCE</small><strong>運動順序</strong></div>
-        <div><small>ACCELERATION DISTANCE</small><strong>加速距離</strong></div>
-      </div>
+      <p class="engineer-pillars"><span>荷重利用</span><span>運動順序</span><span>加速距離</span></p>
+      <p>形や数値だけで判断せず、この3つの関係から競技で起きている現象を考えます。</p>
       <a class="profile-link" href="./principles/index.html">原理・原則を詳しく見る</a>
+
       <h3>各専門スタッフとの連携</h3>
-      <p>トレーナー、コーチ、アナリストなど、各専門スタッフの指導や分析を代替するのではなく、それぞれの専門性が活きる条件を考え、選手とともに競技力の向上を目指します。</p>
-      <p>トレーナーとしてチームに帯同する際は、チームから求められる職務を担います。一方で、ENGINEERとして独立した専門機能を確立できるよう取り組んでいます。</p>
+      <p>トレーナーによる身体作り、コーチによる技術指導、アナリストによる現象の可視化。それぞれの専門性を尊重し、指導や分析がより活きるための条件を考えます。</p>
+      <p>トレーナーとしてチームに帯同する際は、その職務を担います。同時に、ENGINEERとしての専門領域の確立に取り組んでいます。</p>
       <p class="engineer-note">ENGINEERは、adjustment独自の職務定義です。</p>
     </div>
   </section>
