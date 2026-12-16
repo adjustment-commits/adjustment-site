@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>adjustment-lab｜思考を形にし、再現を科学する</title>
 <link rel="manifest" href="../manifest.json">
-<meta name="description" content="adjustment-lab｜現場で生まれた理論を形にする。トレーニング・測定・回復を可視化するアプリと教材を提供。再現性を科学するデジタル拠点。">
+<meta name="description" content="adjustment-labは、競技現場で生まれた疑問や仮説を整理・検証し、知見を教材や評価・記録ツールへつなげる研究・教育部門です。">
 <meta name="theme-color" content="#ffffff">
 <style>
 :root {
@@ -95,12 +95,12 @@ section p {
   color:var(--text);
   opacity:0.9;
 }
-section:nth-of-type(2) h2,
-section:nth-of-type(2) p,
 section:nth-of-type(3) h2,
 section:nth-of-type(3) p,
 section:nth-of-type(4) h2,
-section:nth-of-type(4) p {
+section:nth-of-type(4) p,
+section:nth-of-type(5) h2,
+section:nth-of-type(5) p {
   text-align:center;
   border-left:none;
   padding-left:0;
@@ -308,13 +308,48 @@ footer a {
 footer a:hover {
   text-decoration: underline;
 }
+/* 研究・教育への導入 */
+.lab-research {
+  max-width:700px;
+  text-align:left;
+}
+section.lab-research h2,
+section.lab-research p {
+  text-align:left;
+}
+.lab-research h2 {
+  border-left:none;
+  padding-left:0;
+  padding-top:14px;
+  border-top:1px solid var(--text);
+  font-weight:500;
+}
+.lab-research p {
+  margin:0 0 18px;
+  font-size:0.96rem;
+}
+.lab-research a {
+  color:var(--accent);
+  text-decoration:none;
+  border-bottom:1px solid currentColor;
+  padding-bottom:2px;
+  font-size:0.9rem;
+}
 </style>
 </head>
 <body>
 <section class="hero">
   <img src="../assets/icon-lab.png" alt="lab icon" class="hero-icon">
   <h1>adjustment-lab</h1>
-  <p>思考を形にして再現を科学する。<br>トレーニング・リカバリー・測定を<br>可視化するアプリ群。</p>
+  <p>思考を形にして再現を科学する。<br>競技現場で生まれた疑問を考え、<br>得られた知見を次の現場へつなげる。</p>
+</section>
+<section class="lab-research">
+  <h2>現場から始まる研究・教育</h2>
+  <p>現場で選手を見ていると、説明しきれない現象や疑問に出会います。測定値や選手の反応を手がかりに仮説を立て、原理・原則と照らし合わせながら考えます。</p>
+  <p>得られた知見を整理し、教材や評価・記録ツールへ落とし込み、再び現場で確かめる。adjustment-labは、ENGINEERとしての活動を支える研究・教育部門です。</p>
+  <p><a href="../campus/index.html">Digital Research Campus</a><br>
+    競技現象に関する考察や知見を蓄積する場。</p>
+  <p><a href="../principles/index.html">原理・原則</a></p>
 </section>
 <section>
   <h2>labで重視する3つの原理</h2>
